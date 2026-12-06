@@ -1,4 +1,4 @@
-# Cléo Marques Brasil
+# Cléo ;)
 
 Desenvolvimento de software com foco em aplicações desktop, web e automação de processos. Experiência na construção de sistemas completos, da integração com APIs e serviços em nuvem à interface com o usuário, sempre com atenção a testes, segurança e boas práticas de engenharia.
 
