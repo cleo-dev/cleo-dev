@@ -1,33 +1,24 @@
-# Olá! 👋
+# Cléo Marques Brasil
 
-Aqui ficam meus projetos pessoais e acadêmicos: automação de tarefas do dia a dia, ferramentas para a universidade e vídeos e animações feitos com código.
+Desenvolvimento de software com foco em aplicações desktop, web e automação de processos. Experiência na construção de sistemas completos, da integração com APIs e serviços em nuvem à interface com o usuário, sempre com atenção a testes, segurança e boas práticas de engenharia.
 
-## Projetos em destaque
+## Stack
 
-### Apps e ferramentas
-| Projeto | Descrição | Stack |
+**Linguagens:** Python · Java · Rust · TypeScript / JavaScript · C# · Dart  
+**Back-end:** Flask · FastAPI · Maven · REST APIs · Supabase / PostgreSQL · SQLite  
+**Front-end e desktop:** React · Tailwind CSS · Flutter · WPF · egui  
+**Infraestrutura e qualidade:** Docker · Oracle Cloud (OCI) · GitHub Actions · pytest · CI/CD
+
+## Projetos
+
+| Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [cameras-intelbras](https://github.com/cleo-dev/cameras-intelbras) | App desktop para ver ao vivo as câmeras de gravadores Intelbras (RTSP + FFmpeg com aceleração por hardware) | Rust, egui, FFmpeg |
-| [browsersync](https://github.com/cleo-dev/browsersync) | Extensão que sincroniza o histórico entre Chrome e Brave em tempo real | JavaScript, Supabase |
-| [validador-cpf-email](https://github.com/cleo-dev/validador-cpf-email) | API REST + página web para validar CPF e e-mail, com 100% de cobertura e CI | Python, Flask, pytest |
-| [conversor-de-moedas](https://github.com/cleo-dev/conversor-de-moedas) | Conversor com cotação atualizada e cache offline | HTML, CSS, JavaScript |
-| [escalaapp](https://github.com/cleo-dev/escalaapp) | Converte escalas de enfermagem em PDF para um Word formatado | Python, Streamlit |
-| [oci-freetier-retry](https://github.com/cleo-dev/oci-freetier-retry) | Repete a criação de VMs ARM Always Free na Oracle Cloud até haver capacidade | Python, OCI SDK |
-
-### Universidade (UFOPA)
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [api-sipac-ufopa](https://github.com/cleo-dev/api-sipac-ufopa) | Login no SIPAC e extração de saldo, perfil e histórico do cartão do RU | Java |
-| [ru-conectado-ufersa](https://github.com/cleo-dev/ru-conectado-ufersa) | Protótipo web de carteira digital do RU | React, TypeScript |
-| [lexical-analyzer](https://github.com/cleo-dev/lexical-analyzer) | Analisador léxico para a linguagem didática DL | Java |
-
-### Vídeo, animação e pesquisa
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [video-instrumentos-estados](https://github.com/cleo-dev/video-instrumentos-estados) | Vídeo gerado por código com os 27 estados e seus instrumentos típicos | Python, ffmpeg |
-| [video-doe-sangue](https://github.com/cleo-dev/video-doe-sangue) | Animação da campanha "Doe sangue, doe vida" | Remotion, React |
-| [whatsapp-sound-stickers](https://github.com/cleo-dev/whatsapp-sound-stickers) | Pesquisa sobre o formato das figurinhas com som do WhatsApp | Python, Go, Android |
-
-## Tecnologias
-
-Python · Java · Rust · TypeScript/JavaScript · Dart/Flutter · C# · SQL · Git e GitHub Actions
+| [cameras-intelbras](https://github.com/cleo-dev/cameras-intelbras) | Aplicação desktop para monitoramento ao vivo de gravadores de câmeras via RTSP, com decodificação acelerada por hardware e reconexão automática | Rust, FFmpeg, egui, wgpu |
+| [browsersync](https://github.com/cleo-dev/browsersync) | Extensão de navegador que sincroniza o histórico entre Chrome e Brave em tempo real | JavaScript, Manifest V3, Supabase Realtime |
+| [validador-cpf-email](https://github.com/cleo-dev/validador-cpf-email) | API REST e interface web para validação de CPF e e-mail, com 100% de cobertura de testes e pipeline de CI | Python, Flask, pytest, GitHub Actions |
+| [api-sipac-ufopa](https://github.com/cleo-dev/api-sipac-ufopa) | Biblioteca e CLI de integração com o sistema SIPAC: autenticação, extração de dados e histórico de transações | Java 17, Maven |
+| [ru-conectado-ufersa](https://github.com/cleo-dev/ru-conectado-ufersa) | Aplicação web mobile-first de carteira digital, com autenticação e rotas protegidas | React, TypeScript, Vite, shadcn/ui |
+| [escalaapp](https://github.com/cleo-dev/escalaapp) | Sistema que processa escalas de trabalho em PDF e gera documentos Word formatados | Python, Streamlit, pdfplumber, python-docx |
+| [oci-freetier-retry](https://github.com/cleo-dev/oci-freetier-retry) | Automação de provisionamento de máquinas virtuais na Oracle Cloud | Python, OCI SDK |
+| [conversor-de-moedas](https://github.com/cleo-dev/conversor-de-moedas) | Conversor de moedas com cotação em tempo real e cache offline | JavaScript, HTML, CSS |
+| [lexical-analyzer](https://github.com/cleo-dev/lexical-analyzer) | Analisador léxico implementado do zero para uma linguagem de programação didática | Java |
